@@ -1,4 +1,4 @@
-### Introduction to ES
+# Introduction to ES
 Evolutionary strategies (ES) are zero order optimisation algorithms. They consist of a mutation and selection operators which create new solutions, the better solutions are selected and these steps are repeated till the stop condition is met. There are different types of mutation operation, a common method is to mutate using normal distribution. The simplest algorithm is to mutate the parent, check if the generated solution is better, if it is better then make it the parent of the next iteration which is represented as (1,1)-ES. Mutation can also generate many solutions which have to be evaluated and recombined in some way to generate the next solution. Recombination can be selecting the best solution from the set of generated and parent solutions, a weighted average (based on rank or fitness function) of the best few solutions, etc.
 
 ## CMAES
